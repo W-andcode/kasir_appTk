@@ -1,0 +1,4 @@
+*.db
+database/config.py
+__pycache__/
+*.pyc
